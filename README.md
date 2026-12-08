@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**muye8283/muye8283** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm fengye 🍁
 
-Here are some ideas to get you started:
+**AI Full-Stack Developer · 从想法到可用的产品**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+专注 AI 应用、智能体与 Web 全栈开发。让模型能力走进真实业务，把需求做成能使用、能演示、能继续迭代的产品。
+
+[Email](mailto:muye8283@gmail.com) · **WeChat: qianbo766549195** · **Open to collaboration**
+
+</div>
+
+---
+
+### 我在做什么
+
+- **AI 应用与智能体**：对话助手、知识库问答、RAG、MCP 工具集成与多智能体工作流。
+- **Web 全栈产品**：业务系统、管理后台、数据看板，以及面向用户的前后端功能。
+- **原型到落地**：需求梳理、交互原型、功能开发、接口联调与部署交付。
+- **实用工具与自动化**：把重复操作变成工具，把零散流程连接起来。
+
+### 做事方式
+
+**先弄清需求 → 做出可用版本 → 验证完整流程 → 持续迭代。**
+
+关注清晰的交互、可维护的实现和真实的使用效果。这里会逐步分享开源工具、AI 应用实践与项目中的技术笔记。
+
+### 项目合作
+
+承接 AI 应用、智能体、网站与业务系统开发，也欢迎一起共建实用的开源项目。
+
+**欢迎老板甩单，也欢迎开发者交流。** 联系时带上需求、预算和期望交付时间，我们直接聊怎么落地。
+
+- 微信：`qianbo766549195`
+- 邮箱：[muye8283@gmail.com](mailto:muye8283@gmail.com)
+
+<sub>Build useful things. Share what works.</sub>
